@@ -1,0 +1,103 @@
+/* Global Styles */
+QWidget {
+    font-family: "Cairo", sans-serif;
+}
+
+/* Sidebar Styles */
+QFrame#Sidebar {
+    background-color: #ffffff;
+    border-left: 1px solid #bdc3c7;
+}
+
+QLabel#SidebarTitle {
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Sidebar Buttons */
+QPushButton.SidebarBtn {
+    text-align: right;
+    padding-right: 40px;
+    padding-left: 10px;
+    border: none;
+    border-radius: 5px;
+    color: #2c3e50;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton.SidebarBtn:hover {
+    background-color: #f0f2f5;
+}
+
+QPushButton.SidebarBtn:checked {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Collapsed Sidebar Buttons */
+QPushButton.SidebarBtnCollapsed {
+    text-align: center;
+    padding: 0px;
+    border: none;
+    border-radius: 5px;
+    color: #2c3e50;
+}
+
+QPushButton.SidebarBtnCollapsed:hover {
+    background-color: #f0f2f5;
+}
+
+QPushButton.SidebarBtnCollapsed:checked {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Profile Section */
+QFrame#ProfileContainer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #bdc3c7;
+    margin: 0px;
+    border-radius: 0px;
+}
+
+QFrame#ProfileContainer:hover {
+    background-color: #f1f3f5;
+}
+
+QLabel#ProfileName {
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+    background: transparent;
+}
+
+QLabel#ProfileRole {
+    color: #7f8c8d;
+    font-size: 12px;
+    border: none;
+    background: transparent;
+}
+
+/* Notification & Logout Buttons */
+QPushButton#ProfileIconBtn {
+    border-radius: 15px;
+    background: transparent;
+    border: none;
+}
+
+QPushButton#ProfileIconBtn:hover {
+    background-color: rgba(0,0,0,0.05);
+}
+
+QPushButton#LogoutBtn {
+    border-radius: 15px;
+    background: transparent;
+    border: none;
+}
+
+QPushButton#LogoutBtn:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+}
